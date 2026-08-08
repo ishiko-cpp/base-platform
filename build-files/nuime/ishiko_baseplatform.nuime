@@ -1,0 +1,39 @@
+%YAML 1.2
+---
+nuime-version: "0.1"
+name: IshikoBasePlatform
+targets:
+  - name: lib
+    labels:
+      - nuime:product
+      - nuime:code:static-library
+    input-groups:
+      - labels:
+          - nuime:code:cpp-source
+        base: ../../src
+        inputs:
+          - OS.cpp
+      - labels:
+          - nuime:code:cpp-header
+        base: ../../include/Ishiko
+        inputs:
+          - BasePlatform.hpp
+          - BasePlatform/Compiler.hpp
+          - BasePlatform/linkoptions.hpp
+          - BasePlatform/OS.hpp
+          - BasePlatform/Runtime.hpp
+    output-groups:
+      - outputs:
+          - IshikoBasePlatform
+    properties:
+      - name: nuime:test-suite
+        target-ref:
+          location:
+            url: https://github.com/ishiko-cpp/base-platform/tests/build-files/nuime/IshikoBasePlatformTests.nuime
+          name: tests
+subprojects:
+  - name: IshikoBasePlatformTests
+    labels:
+      - nuime:tests
+    location:
+      url: https://github.com/ishiko-cpp/base-platform/tests/build-files/nuime/IshikoBasePlatformTests.nuime
