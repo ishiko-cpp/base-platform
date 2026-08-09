@@ -26,7 +26,8 @@ targets:
           - BasePlatform/OS.hpp
           - BasePlatform/Runtime.hpp
     output-groups:
-      - outputs:
+      - base: ../../lib
+        outputs:
           - IshikoBasePlatform
     properties:
       - name: nuime:test-suite
