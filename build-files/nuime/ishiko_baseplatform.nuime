@@ -13,6 +13,9 @@ targets:
         base: ../../src
         inputs:
           - OS.cpp
+        properties:
+          - name: nuime:code:cpp-user-include-directories
+            value: ../../include/Ishiko/BasePlatform
       - labels:
           - nuime:code:cpp-header
         base: ../../include/Ishiko
