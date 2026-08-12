@@ -13,15 +13,29 @@ set(HEADER_FILES
     ../../include/Ishiko/BasePlatform/Runtime.hpp
 )
 
-add_library(IshikoBasePlatform STATIC
+add_library(ishiko_baseplatform STATIC
     ${SOURCE_FILES}
     ${HEADER_FILES}
 )
 
-set_target_properties(IshikoBasePlatform PROPERTIES
-    ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/../../lib
+set_target_properties(ishiko_baseplatform PROPERTIES
+    ARCHIVE_OUTPUT_DIRECTORY $<1:${CMAKE_CURRENT_SOURCE_DIR}/../../lib>
 )
 
-target_include_directories(IshikoBasePlatform PRIVATE
+set_target_properties(ishiko_baseplatform PROPERTIES
+    PREFIX lib
+)
+
+if(CMAKE_VS_PLATFORM_NAME STREQUAL "x64")
+    set(NUIME_ARCH_TAG "-x64")
+elseif(CMAKE_VS_PLATFORM_NAME STREQUAL "Win32")
+    set(NUIME_ARCH_TAG "-x86")
+endif()
+
+set_target_properties(ishiko_baseplatform PROPERTIES
+    OUTPUT_NAME ishiko_baseplatform$<$<CONFIG:Debug>:-gd>${NUIME_ARCH_TAG}
+)
+
+target_include_directories(ishiko_baseplatform PRIVATE
     ../../include/Ishiko/BasePlatform
 )
