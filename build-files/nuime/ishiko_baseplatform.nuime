@@ -28,7 +28,18 @@ targets:
     output-groups:
       - base: ../../lib
         outputs:
-          - IshikoBasePlatform
+          - name: ishiko_baseplatform
+            filename:
+              prefix: lib
+              tags:
+                - axis: nuime:code:configuration
+                  values:
+                    debug: "-gd"
+                    release: ""
+                - axis: nuime:code:architecture
+                  values:
+                    x86: "-x86"
+                    x64: "-x64"
     properties:
       - name: nuime:test-suite
         target-ref:
