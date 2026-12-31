@@ -13,6 +13,7 @@ targets:
         base: ../../src
         inputs:
           - OS.cpp
+          - PlatformNames.cpp
         properties:
           - name: nuime:code:cpp-user-include-directories
             value: ../../include/Ishiko/BasePlatform
@@ -24,6 +25,7 @@ targets:
           - BasePlatform/Compiler.hpp
           - BasePlatform/linkoptions.hpp
           - BasePlatform/OS.hpp
+          - BasePlatform/PlatformNames.hpp
           - BasePlatform/Runtime.hpp
     output-groups:
       - base: ../../lib

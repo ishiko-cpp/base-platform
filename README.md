@@ -11,8 +11,6 @@ Code to handle differences between operating systems.
 
 ## Project Status
 
-[![ishiko-cpp](https://circleci.com/gh/ishiko-cpp/base-platform.svg?style=shield)](https://circleci.com/gh/ishiko-cpp/base-platform)
-
 This project is in early development and not ready for public use yet. 
 
 
