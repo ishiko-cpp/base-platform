@@ -163,10 +163,12 @@
     <ClCompile Include="..\..\src\CompilerTests.cpp" />
     <ClCompile Include="..\..\src\main.cpp" />
     <ClCompile Include="..\..\src\OSTests.cpp" />
+    <ClCompile Include="..\..\src\PlatformNamesTests.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\src\CompilerTests.hpp" />
     <ClInclude Include="..\..\src\OSTests.hpp" />
+    <ClInclude Include="..\..\src\PlatformNamesTests.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
