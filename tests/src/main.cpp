@@ -6,6 +6,7 @@
 
 #include "OSTests.hpp"
 #include "CompilerTests.hpp"
+#include "PlatformNamesTests.hpp"
 #include "Ishiko/BasePlatform/linkoptions.hpp"
 #include <Ishiko/TestFramework/Core.hpp>
 
@@ -18,6 +19,7 @@ int main(int argc, char* argv[])
     TestSequence& theTests = theTestHarness.tests();
     theTests.append<OSTests>();
     theTests.append<CompilerTests>();
+    theTests.append<PlatformNamesTests>();
 
     return theTestHarness.run();
 }
