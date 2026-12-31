@@ -155,12 +155,14 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\..\src\OS.cpp" />
+    <ClCompile Include="..\..\src\PlatformNames.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\include\Ishiko\BasePlatform.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\Compiler.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\linkoptions.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\OS.hpp" />
+    <ClInclude Include="..\..\include\Ishiko\BasePlatform\PlatformNames.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\Runtime.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\windows\IshikoWindows.hpp" />
     <ClInclude Include="..\..\include\Ishiko\BasePlatform\windows\IshikoWinsock2.hpp" />
