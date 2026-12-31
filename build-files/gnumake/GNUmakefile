@@ -56,12 +56,15 @@ $(if $(_builddir_error),$(error Failed to create build directory: $(_builddir_er
 endif
 all: ../bakefile/../../lib/lib$(if $(call _equal,$(config),Debug),IshikoBasePlatform-d,IshikoBasePlatform).a
 
-../bakefile/../../lib/lib$(if $(call _equal,$(config),Debug),IshikoBasePlatform-d,IshikoBasePlatform).a: $(_builddir)IshikoBasePlatform_OS.o
-	$(AR) rc $@ $(_builddir)IshikoBasePlatform_OS.o
+../bakefile/../../lib/lib$(if $(call _equal,$(config),Debug),IshikoBasePlatform-d,IshikoBasePlatform).a: $(_builddir)IshikoBasePlatform_OS.o $(_builddir)IshikoBasePlatform_PlatformNames.o
+	$(AR) rc $@ $(_builddir)IshikoBasePlatform_OS.o $(_builddir)IshikoBasePlatform_PlatformNames.o
 	$(RANLIB) $@
 
 $(_builddir)IshikoBasePlatform_OS.o: ../../src/OS.cpp
 	$(CXX) -c -o $@ $(CPPFLAGS) $(CXXFLAGS) -MD -MP -fPIC -DPIC -pthread -I../../include/Ishiko/BasePlatform -std=c++14 ../../src/OS.cpp
+
+$(_builddir)IshikoBasePlatform_PlatformNames.o: ../../src/PlatformNames.cpp
+	$(CXX) -c -o $@ $(CPPFLAGS) $(CXXFLAGS) -MD -MP -fPIC -DPIC -pthread -I../../include/Ishiko/BasePlatform -std=c++14 ../../src/PlatformNames.cpp
 
 clean:
 	rm -f $(_builddir)*.o

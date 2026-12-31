@@ -29,6 +29,7 @@ program IshikoBasePlatformTests : IshikoBasePlatform, IshikoTestFrameworkCore
     {
         ../../src/CompilerTests.hpp
         ../../src/OSTests.hpp
+        ../../src/PlatformNamesTests.hpp
     }
 
     sources
@@ -36,5 +37,6 @@ program IshikoBasePlatformTests : IshikoBasePlatform, IshikoTestFrameworkCore
         ../../src/CompilerTests.cpp
         ../../src/main.cpp
         ../../src/OSTests.cpp
+        ../../src/PlatformNamesTests.cpp
     }
 }

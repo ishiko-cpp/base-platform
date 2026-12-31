@@ -7,6 +7,7 @@
 #include "BasePlatform/Compiler.hpp"
 #include "BasePlatform/linkoptions.hpp"
 #include "BasePlatform/OS.hpp"
+#include "BasePlatform/PlatformNames.hpp"
 #include "BasePlatform/Runtime.hpp"
 
 #endif

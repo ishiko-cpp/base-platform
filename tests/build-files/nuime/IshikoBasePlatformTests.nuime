@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="https://nuime.org/schema/core/1">
-  <name>IshikoBasePlatformTests</name>
-</project>
+%YAML 1.2
+---
+nuime-version: "0.1"
+name: IshikoBasePlatformTests
+targets:
+  - name: tests
+    labels:
+      - nuime:tests
+      - nuime:code:executable
+    input-groups:
+      - labels:
+          - nuime:code:cpp-source
+        base: ../../src
+        inputs:
+          - CompilerTests.cpp
+          - main.cpp
+          - OSTests.cpp
+          - PlatformNamesTests.cpp
+      - labels:
+          - nuime:code:cpp-header
+        base: ../../src
+        inputs:
+          - CompilerTests.hpp
+          - OSTests.hpp
+          - PlatformNamesTests.hpp
+    output-groups:
+      - outputs:
+          - IshikoBasePlatformTests
